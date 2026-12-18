@@ -19,7 +19,7 @@
 </details>
 
 <details>
-<summary>🎖️ Certificates</summary>
+<summary>☁️ Online courses</summary>
   
   > ## 🤖 Machine learning
   
