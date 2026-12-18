@@ -51,6 +51,4 @@ nav:
   - Projects:
     - Packages: 'projects/packages.md'
     - Projects: 'projects/projects.md'
-  - Tutorials: 
-    - Download a movie: 'tutorials/download-movie.md'
-    - Build a repo: 'tutorials/build-a-repo.md'
+  - Tutorials: 'tutorials/'

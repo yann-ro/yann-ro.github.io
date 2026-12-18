@@ -8,8 +8,8 @@
 > * Abstracts
 >   * ESMO 2024 [Deep learning tertiary lymphoid structures detection on HES/H&E slides and association to survival outcome in sarcoma](https://www.annalsofoncology.org/article/S0923-7534(24)03389-1/fulltext)
 > * Posters
->   * ESMO 2024 [Deep learning tertiary lymphoid structures detection on HES/H&E slides and association to survival outcome in sarcoma](ressources/esmo_2024_poster.pdf)
->   * DP&AI 2024 [Development of TLS  Detect, a deep learning tool to predict the presence of tertiary lymphoid structures (TLS) on pan-tumor routine whole slide images](ressources/DP&AI_2024_poster.pdf)
+>   * ESMO 2024 [Deep learning tertiary lymphoid structures detection on HES/H&E slides and association to survival outcome in sarcoma](docs/assets/ressources/esmo_2024_poster.pdf)
+>   * DP&AI 2024 [Development of TLS  Detect, a deep learning tool to predict the presence of tertiary lymphoid structures (TLS) on pan-tumor routine whole slide images](docs/assets/ressources/DP&AI_2024_poster.pdf)
 </details>
 
 <details>
