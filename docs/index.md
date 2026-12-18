@@ -56,9 +56,6 @@ hide:
 
 !!! news "News"
 
-    **2023-09-10** - .
-
-    **2023-01-10** - .
 
 <br clear="left"/>
 # Contact
