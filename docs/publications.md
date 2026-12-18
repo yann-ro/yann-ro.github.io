@@ -79,6 +79,26 @@
 
 ---
 
+??? publication "A cell-level staining quantification framework for HER2 prediction"
+
+    ### **A cell-level staining quantification framework for HER2 prediction**
+    <div style="margin-bottom: 10px;">
+      *ESMO 2025*
+    </div>
+    <div class="img-text" style="align-items: center;">
+      <img style="float: left; margin-right: 10px" width="250" height="250" src="../assets/noimage.png">
+      <br clear="left"/>
+      <div style="text-align: justify">
+        HER2 immunohistochemistry (IHC) underpins therapy selection, yet antibody-drug conjugates (ADCs) demand richer readouts than categorical scores. We present an IHC-tuned foundation model (FM) that performs cell-level segmentation and membrane quantification, enabling continuous and spatially aware HER2 metrics pertinent to ADC response. The pipeline adheres to current ASCO/CAP criteria and is readily adaptable to future revisions.
+      </div>
+    </div>
+    <br clear="left"/>
+    <div style="align-items: center; display: block; text-align: right;">
+      <button onclick="window.open('https://www.esmorwd.org/article/S2949-8201(25)00096-7/fulltext','_blank')">URL</button>
+    </div>
+
+---
+
 ## **Posters**
 
 ---
