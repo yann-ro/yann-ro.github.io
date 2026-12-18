@@ -91,7 +91,7 @@
     </div>
     <div class="img-text" style="display: flex; gap: 12px; align-items: flex-start;">
       <object
-        data="../assets/ressources/esmo_2024_poster.pdf#page=1&toolbar=0&navpanes=0&view=FitH"
+        data="../../ressources/esmo_2024_poster.pdf#page=1&toolbar=0&navpanes=0&view=FitH"
         type="application/pdf"
         width="250"
         height="250"
@@ -109,7 +109,7 @@
     </div>
     <br clear="left"/>
     <div style="align-items: center; display: block; text-align: right;">
-      <button onclick="window.open('../assets/ressources/esmo_2024_poster.pdf','_blank')">PDF</button>
+      <button onclick="window.open('../../ressources/esmo_2024_poster.pdf','_blank')">PDF</button>
     </div>
 
 ---
@@ -122,7 +122,7 @@
     </div>
     <div class="img-text" style="display: flex; gap: 12px; align-items: flex-start;">
       <object
-        data="../assets/ressources/DP&AI_2024_poster.pdf#page=1&toolbar=0&navpanes=0&view=FitH"
+        data="../../ressources/DP&AI_2024_poster.pdf#page=1&toolbar=0&navpanes=0&view=FitH"
         type="application/pdf"
         width="250"
         height="250"
@@ -136,7 +136,7 @@
       </div>
     </div>
     <div style="display: block; text-align: right; margin-top: 8px;">
-      <button onclick="window.open('../assets/ressources/DP&AI_2024_poster.pdf','_blank')">PDF</button>
+      <button onclick="window.open('../../ressources/DP&AI_2024_poster.pdf','_blank')">PDF</button>
     </div>
 
   ---
