@@ -1,6 +1,6 @@
-site_name: NAME SURNAME
-site_description: NAME SURNAME Academic Webpage
-site_author: NAME SURNAME
+site_name: Yann Rodriguez
+site_description: Yann Rodriguez Academic Webpage
+site_author: Yann Rodriguez
 
 theme:
   name: material
@@ -37,7 +37,7 @@ extra:
 extra_css:
   - stylesheets/extra.css
 
-copyright: Copyright &copy; 2023 NAME SURNAME
+copyright: Copyright &copy; 2026 Yann Rodriguez
 
 markdown_extensions:
   - admonition
@@ -47,5 +47,7 @@ markdown_extensions:
 
 nav:
   - About me: 'index.md'
-  - Publications: 'publications/publications.md'
-  - Contact: 'contact/contact.md'
+  - Publications: 'publications.md'
+  - Tutorials: 
+    - Download a movie: 'tutorials/download-movie.md'
+    - Build a repo: 'tutorials/build-a-repo.md'

@@ -44,29 +44,29 @@ hide:
 </style>
 
 # Yann Rodriguez
+
 <div class="img-text" style="align-items: center;">
   <img style="float: right; margin-right: 10px;" width="300" height="300" src="./assets/avatar.png" />
   <br clear="left"/>
   <div class="img-text-div" style="text-align: justify;"> 
-    I am NAME SURNAME and I am a PhD Candidate at UNIVERSITY NAME at <a href="https://google.com" target="_blank">LAB NAME</a>.
+    Hey I am Yann Rodriguez 👋
   </div>
 </div>
 <br clear="left"/>
 
 !!! news "News"
 
-    **2023-09-10** - I received the [Fellowship](https://google.com){:target="_blank"}. See more [here](https://google.com){:target="_blank"}.
+    **2023-09-10** - .
 
-    **2023-01-10** - Our work on **PAPER TITLE** gets accepted at [Journal](https://google.com){:target="_blank"}.
-
-    **2022-05-10** - I received the [Fellowship](https://google.com){:target="_blank"} to pursue my PhD at [Lab](https://google.com){:target="_blank"}.
+    **2023-01-10** - .
 
 <br clear="left"/>
+# Contact
+
 <div style="align-items: center; display: block; text-align: center;">
-  <a class="contact-icon" target="_blank" href="https://orcid.org"> <img style="float: center; margin-right: 20px" width="50" height="50" src="./assets/ORCIDiD.png"></a>
-  <a class="contact-icon" target="_blank" href="https://scholar.google.com"> <img style="float: center; margin-right: 20px" width="42" height="42" src="./assets/googlescholar.png"></a>
-  <a class="contact-icon" target="_blank" href="https://www.linkedin.com"> <img style="float: center; margin-right: 20px" width="50" height="50" src="./assets/linkedin.png"></a>
-  <a class="contact-icon" target="_blank" href="https://github.com"> <img style="float: center; margin-right: 20px" width="50" height="50" src="./assets/github.png"></a>
-  <a class="contact-icon" target="_blank" href="mailto:EMAIL"> <img style="float: center; margin-right: 20px" width="50" height="50" src="./assets/mail.png"></a>
+  <a class="contact-icon" target="_blank" href="https://scholar.google.com"> <img style="float: center; margin-right: 20px" width="42" height="42" src="../../assets/googlescholar.png"></a>
+  <a class="contact-icon" target="_blank" href="https://www.linkedin.com/in/yann-rodriguez/"> <img style="float: center; margin-right: 20px" width="50" height="50" src="../../assets/linkedin.png"></a>
+  <a class="contact-icon" target="_blank" href="https://github.com/yann-ro"> <img style="float: center; margin-right: 20px" width="50" height="50" src="../../assets/github.png"></a>
+  <a class="contact-icon" target="_blank" href="mailto:yann.rodriguez@wanadoo.fr"> <img style="float: center; margin-right: 20px" width="50" height="50" src="../../assets/mail.png"></a>
 </div>
 
