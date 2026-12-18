@@ -48,6 +48,9 @@ markdown_extensions:
 nav:
   - About me: 'index.md'
   - Publications: 'publications.md'
+  - Projects:
+    - Packages: 'projects/packages.md'
+    - Projects: 'projects/projects.md'
   - Tutorials: 
     - Download a movie: 'tutorials/download-movie.md'
     - Build a repo: 'tutorials/build-a-repo.md'
