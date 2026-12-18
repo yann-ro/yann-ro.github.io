@@ -64,7 +64,6 @@ hide:
 # Contact
 
 <div style="align-items: center; display: block; text-align: center;">
-  <a class="contact-icon" target="_blank" href="https://scholar.google.com"> <img style="float: center; margin-right: 20px" width="42" height="42" src="../../assets/googlescholar.png"></a>
   <a class="contact-icon" target="_blank" href="https://www.linkedin.com/in/yann-rodriguez/"> <img style="float: center; margin-right: 20px" width="50" height="50" src="../../assets/linkedin.png"></a>
   <a class="contact-icon" target="_blank" href="https://github.com/yann-ro"> <img style="float: center; margin-right: 20px" width="50" height="50" src="../../assets/github.png"></a>
   <a class="contact-icon" target="_blank" href="mailto:yann.rodriguez@wanadoo.fr"> <img style="float: center; margin-right: 20px" width="50" height="50" src="../../assets/mail.png"></a>

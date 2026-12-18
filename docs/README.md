@@ -6,7 +6,7 @@
 > * Papers
 >   * ICML 2025 [Joint probabilistic modeling of pseudobulk and single-cell transcriptomics enables accurate estimation of cell type composition](https://www.biorxiv.org/content/10.1101/2025.05.28.656123v1)
 > * Abstracts
->   * ESMO 2024 [Deep learning tertiary lymphoid structures detection on HES/H&E slides and association to survival outcome in sarcoma](https://oncologypro.esmo.org/meeting-resources/esmo-congress-2024/deep-learning-tertiary-lymphoid-structures-detection-on-hes-h-e-slides-and-association-to-survival-outcome-in-sarcoma)
+>   * ESMO 2024 [Deep learning tertiary lymphoid structures detection on HES/H&E slides and association to survival outcome in sarcoma](https://www.annalsofoncology.org/article/S0923-7534(24)03389-1/fulltext)
 > * Posters
 >   * ESMO 2024 [Deep learning tertiary lymphoid structures detection on HES/H&E slides and association to survival outcome in sarcoma](ressources/esmo_2024_poster.pdf)
 >   * DP&AI 2024 [Development of TLS  Detect, a deep learning tool to predict the presence of tertiary lymphoid structures (TLS) on pan-tumor routine whole slide images](ressources/DP&AI_2024_poster.pdf)

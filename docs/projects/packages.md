@@ -34,7 +34,7 @@
 </style>
 
 ???+ example "PyDeconv"
-    ### **PyDeconv**
+    ### **🧬 PyDeconv**
     <div style="margin-bottom: 12px;">
         <em>Python implementation of bulk RNA-seq deconvolution algorithms</em>
     </div>
@@ -68,11 +68,8 @@
         </div>
     </div>
 
-    <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 15px;">
-        <a href="https://owkin.github.io/PyDeconv/" target="_blank" class="md-button">
-            Documentation
-        </a>
-        <a href="https://github.com/owkin/PyDeconv/" target="_blank" class="md-button md-button--primary">
-            View on GitHub
-        </a>
+    <br clear="left"/>
+    <div style="align-items: center; display: block; text-align: right;">
+        <button onclick="window.open('https://owkin.github.io/PyDeconv/','_blank')">Documentation</button>
+        <button onclick="window.open('https://github.com/owkin/PyDeconv/','_blank')">View on GitHub</button>
     </div>

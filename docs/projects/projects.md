@@ -34,46 +34,34 @@
 </style>
 
 
-???+ example "PyDeconv"
-    ### **PyDeconv**
+???+ example "ROROAD TRIP"
+    ### **🗺️ Roroad Trip**
     <div style="margin-bottom: 12px;">
-        <em>Python implementation of bulk RNA-seq deconvolution algorithms</em>
+        <em>1 year travelmap in Latin America</em>
     </div>
 
-    <div style="margin-bottom: 15px; display: flex; flex-wrap: wrap; gap: 6px;">
-        <a href="https://github.com/owkin/PyDeconv/stargazers" target="_blank">
-            <img src="https://img.shields.io/github/stars/owkin/PyDeconv?style=flat-square&logo=github&color=blue" alt="GitHub Stars">
-        </a>
-        <a href="https://github.com/owkin/PyDeconv/issues" target="_blank">
-            <img src="https://img.shields.io/github/issues/owkin/PyDeconv?style=flat-square" alt="Open Issues">
-        </a>
-        <a href="https://github.com/owkin/PyDeconv/commits/main/" target="_blank">
-            <img src="https://img.shields.io/github/last-commit/owkin/PyDeconv?style=flat-square" alt="Last Commit">
-        </a>
-    </div>
+
 
     <div class="img-text" style="display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap;">
-        <img style="border-radius: 8px; object-fit: contain;" width="220" src="https://github.com/owkin/PyDeconv/raw/main/assets/benchmark_granularities_results_2nd_level_granularity_patients.png" alt="PyDeconv logo">
+        <img style="border-radius: 8px; object-fit: contain;" width="220" src="../../assets/roroadtrip-overview.jpeg" alt="PyDeconv logo">
         <div style="flex: 1; min-width: 240px; text-align: justify;">
             <p style="margin-top: 0;">
-                <strong>PyDeconv</strong> is an open-source Python library developed by Owkin for bulk RNA-seq cell-type deconvolution. It provides unified, reproducible implementations of widely used deconvolution algorithms to estimate cell-type proportions from bulk transcriptomic data.
+                12 months including: transatlantic crossing, 5 volunteerings, 15 countries visited and a lot of memories 🤩.
             </p>
             <p>
-                <strong>Key highlights:</strong>
+                <strong>Key features:</strong>
                 <ul>
-                    <li>Standardized Python API for bulk RNA-seq deconvolution workflows</li>
-                    <li>Easy integration with scientific Python ecosystems (NumPy, Pandas, SciPy)</li>
-                    <li>Open-source under the Owkin GitHub organization</li>
+                    <li>Route history</li>
+                    <li>Geotagged photos</li>
+                    <li>GPX track support for hiking, kitesurfing, and paragliding</li>
                 </ul>
             </p>
         </div>
     </div>
 
-    <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 15px;">
-        <a href="https://owkin.github.io/PyDeconv/" target="_blank" class="md-button">
-            Documentation
-        </a>
-        <a href="https://github.com/owkin/PyDeconv/" target="_blank" class="md-button md-button--primary">
-            View on GitHub
-        </a>
+    <br clear="left"/>
+
+    <div style="align-items: center; display: block; text-align: right;">
+        <button onclick="window.open('https://yann-ro.github.io/roroad-trip/','_blank')">URL</button>
+        <button onclick="window.open('https://github.com/yann-ro/roroad-trip/','_blank')">View on GitHub</button>
     </div>
