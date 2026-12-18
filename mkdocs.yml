@@ -1,6 +1,7 @@
 site_name: Yann Rodriguez
 site_description: Yann Rodriguez Academic Webpage
 site_author: Yann Rodriguez
+site_url: https://yann-ro.github.io/
 
 theme:
   name: material
